@@ -1,0 +1,41 @@
+id: generic-business
+version: 0.1.0
+extends: null
+description: A neutral starting point for a small business website.
+
+pages:
+  required:
+    - home
+    - about
+    - offers
+    - portfolio
+    - contact
+    - imprint
+    - privacy
+  optional:
+    - faq
+    - location
+    - insights
+
+content:
+  collections:
+    - offers
+    - faqs
+
+ctas:
+  default:
+    type: contact
+    channel: email
+    label: Contact us
+  recommended:
+    - contact
+    - external
+
+questions:
+  - business
+  - audience
+  - positioning
+  - offers
+  - location
+  - contact
+  - brand

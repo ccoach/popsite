@@ -1,0 +1,27 @@
+id: consultant
+version: 0.1.0
+extends: generic-business
+description: A starting point for consultants, architects and independent experts.
+
+pages:
+  add:
+    - approach
+    - projects
+    - insights
+
+content:
+  collections:
+    - projects
+    - articles
+
+ctas:
+  recommended:
+    - contact
+    - booking
+    - external
+
+questions:
+  - expertise
+  - approach
+  - project-examples
+  - collaboration

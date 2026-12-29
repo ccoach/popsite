@@ -1,0 +1,31 @@
+# Default sitemap for a small business website.
+# Review it during the initial flow and keep paths stable once published.
+pages:
+  - id: home
+    path: /
+    type: home
+    status: required
+  - id: about
+    path: /about/
+    type: generic-page
+    status: required
+  - id: offers
+    path: /offers/
+    type: offers-index
+    status: required
+  - id: portfolio
+    path: /portfolio/
+    type: portfolio
+    status: required
+  - id: contact
+    path: /contact/
+    type: contact
+    status: required
+  - id: imprint
+    path: /impressum/
+    type: legal
+    status: required
+  - id: privacy
+    path: /datenschutz/
+    type: legal
+    status: required

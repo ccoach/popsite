@@ -1,0 +1,28 @@
+project:
+  id: string
+  name: string
+  profile: string
+  profileVersion: string
+  locale: string
+  country: string
+
+brand:
+  name: string
+  positioning: string
+  tone: array
+  colors: object
+
+organization:
+  type: string
+  legalName: string
+  description: string
+
+location:
+  city: string
+  region: string
+  country: string
+
+deployment:
+  preview: string
+  production: string
+  method: string

@@ -1,0 +1,17 @@
+---
+const { title = 'Popsite Website', description = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="de">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content={description} /><title>{title}</title></head>
+  <body>
+    <header class="site-header"><a class="brand" href="/">{title}</a><nav aria-label="Hauptnavigation"><a href="/about/">Über uns</a><a href="/offers/">Leistungen</a><a href="/portfolio/">Portfolio</a><a href="/contact/">Kontakt</a></nav></header>
+    <main><slot /></main>
+    <footer><span>Eine Popsite Website</span><span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></span></footer>
+  </body>
+</html>
+<style is:global>
+  :root { font-family: system-ui, sans-serif; color: #172536; background: #f7f5f0; } * { box-sizing: border-box; } body { margin: 0; min-height: 100vh; } a { color: inherit; }
+  .site-header, footer { display: flex; justify-content: space-between; gap: 2rem; align-items: center; max-width: 1120px; margin: 0 auto; padding: 1.5rem; } .site-header { border-bottom: 1px solid #dfe3e2; } .brand { font-weight: 700; text-decoration: none; } nav { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .95rem; } nav a, footer a { text-decoration: none; } main { max-width: 1120px; margin: 0 auto; padding: 4rem 1.5rem 6rem; } footer { border-top: 1px solid #dfe3e2; color: #66727a; font-size: .85rem; }
+  .eyebrow { color: #6e8fa3; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; } .hero { max-width: 760px; padding: 5rem 0 4rem; } h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); line-height: 1; margin: 1rem 0 1.5rem; } h2 { font-size: 2rem; margin-top: 3rem; } p, li { max-width: 680px; font-size: 1.1rem; line-height: 1.65; } .button { display: inline-block; margin-top: 1rem; padding: .8rem 1.1rem; background: #172536; color: white; text-decoration: none; border-radius: 999px; } .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; } .card { padding: 1.25rem; background: white; border: 1px solid #e1e4e2; border-radius: 1rem; }
+</style>
